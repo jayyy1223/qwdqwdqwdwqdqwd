@@ -1,0 +1,63 @@
+﻿  main.cpp
+C:\Users\jay\Downloads\Lithium\AutoSpoof\modules\imgui\imconfig.h(17,9): warning C4005: 'IMGUI_ENABLE_FREETYPE': macro redefinition
+  (compiling source file 'main.cpp')
+      C:\Users\jay\Downloads\Lithium\AutoSpoof\modules\imgui\imconfig.h(17,9):
+      'IMGUI_ENABLE_FREETYPE' previously declared on the command line
+  
+C:\Users\jay\Downloads\Lithium\AutoSpoof\main.cpp(30,10): error C1083: Cannot open include file: 'D3DX11tex.h': No such file or directory
+  imgui.cpp
+C:\Users\jay\Downloads\Lithium\AutoSpoof\modules\imgui\imconfig.h(17,9): warning C4005: 'IMGUI_ENABLE_FREETYPE': macro redefinition
+  (compiling source file 'modules/imgui/imgui.cpp')
+      C:\Users\jay\Downloads\Lithium\AutoSpoof\modules\imgui\imconfig.h(17,9):
+      'IMGUI_ENABLE_FREETYPE' previously declared on the command line
+  
+C:\Users\jay\Downloads\Lithium\AutoSpoof\modules\imgui\imgui.cpp(864,10): error C1083: Cannot open include file: './examples/example_win32_directx11/imgui_settings.h': No such file or directory
+  imgui_draw.cpp
+C:\Users\jay\Downloads\Lithium\AutoSpoof\modules\imgui\imconfig.h(17,9): warning C4005: 'IMGUI_ENABLE_FREETYPE': macro redefinition
+  (compiling source file 'modules/imgui/imgui_draw.cpp')
+      C:\Users\jay\Downloads\Lithium\AutoSpoof\modules\imgui\imconfig.h(17,9):
+      'IMGUI_ENABLE_FREETYPE' previously declared on the command line
+  
+C:\Users\jay\Downloads\Lithium\AutoSpoof\modules\imgui\imgui_draw.cpp(40,10): error C1083: Cannot open include file: 'misc/freetype/imgui_freetype.h': No such file or directory
+  imgui_impl_dx11.cpp
+C:\Users\jay\Downloads\Lithium\AutoSpoof\modules\imgui\imconfig.h(17,9): warning C4005: 'IMGUI_ENABLE_FREETYPE': macro redefinition
+  (compiling source file 'modules/imgui/imgui_impl_dx11.cpp')
+      C:\Users\jay\Downloads\Lithium\AutoSpoof\modules\imgui\imconfig.h(17,9):
+      'IMGUI_ENABLE_FREETYPE' previously declared on the command line
+  
+  imgui_impl_win32.cpp
+C:\Users\jay\Downloads\Lithium\AutoSpoof\modules\imgui\imconfig.h(17,9): warning C4005: 'IMGUI_ENABLE_FREETYPE': macro redefinition
+  (compiling source file 'modules/imgui/imgui_impl_win32.cpp')
+      C:\Users\jay\Downloads\Lithium\AutoSpoof\modules\imgui\imconfig.h(17,9):
+      'IMGUI_ENABLE_FREETYPE' previously declared on the command line
+  
+  imgui_tables.cpp
+C:\Users\jay\Downloads\Lithium\AutoSpoof\modules\imgui\imconfig.h(17,9): warning C4005: 'IMGUI_ENABLE_FREETYPE': macro redefinition
+  (compiling source file 'modules/imgui/imgui_tables.cpp')
+      C:\Users\jay\Downloads\Lithium\AutoSpoof\modules\imgui\imconfig.h(17,9):
+      'IMGUI_ENABLE_FREETYPE' previously declared on the command line
+  
+  imgui_widgets.cpp
+C:\Users\jay\Downloads\Lithium\AutoSpoof\modules\imgui\imconfig.h(17,9): warning C4005: 'IMGUI_ENABLE_FREETYPE': macro redefinition
+  (compiling source file 'modules/imgui/imgui_widgets.cpp')
+      C:\Users\jay\Downloads\Lithium\AutoSpoof\modules\imgui\imconfig.h(17,9):
+      'IMGUI_ENABLE_FREETYPE' previously declared on the command line
+  
+C:\Users\jay\Downloads\Lithium\AutoSpoof\modules\imgui\imgui_widgets.cpp(40,10): error C1083: Cannot open include file: 'examples/example_win32_directx11/imgui_settings.h': No such file or directory
+  imgui_combo.cpp
+C:\Users\jay\Downloads\Lithium\AutoSpoof\modules\imgui\imconfig.h(17,9): warning C4005: 'IMGUI_ENABLE_FREETYPE': macro redefinition
+  (compiling source file 'imgui_combo.cpp')
+      C:\Users\jay\Downloads\Lithium\AutoSpoof\modules\imgui\imconfig.h(17,9):
+      'IMGUI_ENABLE_FREETYPE' previously declared on the command line
+  
+C:\Users\jay\Downloads\Lithium\AutoSpoof\imgui_combo.cpp(94,102): error C2665: 'ImGui::GetColorU32': no overloaded function could convert all the argument types
+      C:\Users\jay\Downloads\Lithium\AutoSpoof\modules\imgui\imgui.h(426,29):
+      could be 'ImU32 ImGui::GetColorU32(ImGuiCol,float)'
+          C:\Users\jay\Downloads\Lithium\AutoSpoof\imgui_combo.cpp(94,102):
+          'ImU32 ImGui::GetColorU32(ImGuiCol,float)': cannot convert argument 1 from 'ImVec4' to 'ImGuiCol'
+              C:\Users\jay\Downloads\Lithium\AutoSpoof\imgui_combo.cpp(94,122):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Users\jay\Downloads\Lithium\AutoSpoof\imgui_combo.cpp(94,102):
+      while trying to match the argument list '(ImVec4, float)'
+  
+C:\Users\jay\Downloads\Lithium\AutoSpoof\imgui_combo.cpp(96,126): warning C4305: 'argument': truncation from 'double' to 'float'

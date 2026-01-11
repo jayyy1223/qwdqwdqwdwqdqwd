@@ -1,0 +1,11 @@
+LiteWare V2 - DirectX 9 Initialization Failed
+
+Direct3DCreate9 timed out after 3 seconds.
+
+This may be caused by:
+- Graphics driver issues
+- DirectX runtime problems
+- DirectX 9 not supported on this system
+- System configuration issues
+
+Please check your graphics drivers and DirectX installation.
